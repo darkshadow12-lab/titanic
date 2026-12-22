@@ -1,0 +1,17 @@
+{
+  "name": "son-sinyal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Son Sinyal - iki kisilik hikaye oyunu (RMS Titanic, 1912)",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=esm --outfile=public/game.js --loader:.glsl=text --target=es2022 --minify --sourcemap",
+    "dev": "esbuild src/main.js --bundle --format=esm --outfile=public/game.js --loader:.glsl=text --target=es2022 --sourcemap --watch",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  }
+}

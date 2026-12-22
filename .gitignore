@@ -1,0 +1,5 @@
+node_modules/
+/assets/
+__pycache__/
+*.map
+*.log
