@@ -2,6 +2,8 @@
 
 14 Nisan 1912 gecesi RMS Titanic'te geçen, iki kişilik hikâye oyunu. Tarayıcıda çalışır; modeller, dokular, sesler ve müzik kodla üretilmiştir. Karakterler ve hikâye özgündür.
 
+**Tarayıcıda oyna:** https://darkshadow12-lab.github.io/titanic/
+
 ## Çalıştırma
 
 [Node.js](https://nodejs.org) gerekir.
@@ -12,7 +14,7 @@
 ## Modlar
 
 - Aynı bilgisayarda iki kişi (bölünmüş ekran)
-- Çevrimiçi oda (aynı ağda, dört harfli kodla)
+- Çevrimiçi oda (dört harfli kodla; web sürümünde iki tarayıcı WebRTC ile doğrudan bağlanır)
 - Tek başına (Tab ile karakter değiştir)
 
 İlerleme kontrol noktalarında kaydedilir; ana menüden kaldığın yerden devam edebilirsin.
